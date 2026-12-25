@@ -1,0 +1,3 @@
+#!/bin/zsh
+# godot/tools/run1.sh tag seconds "script" : one game with a time limit; prints how it ended
+cd "${0:h}/.."; /Applications/Godot.app/Contents/MacOS/Godot --path . --windowed --resolution ${RX:-1600}x${RY:-900} ${=GA} -- "script=$3" > /tmp/rally_$1.log 2>&1 & p=$!; t=0; while kill -0 $p 2>/dev/null; do sleep .5; t=$((t+1)); [ $t -gt $(($2*2)) ] && { echo "$1: TIME LIMIT, stopped"; sample $p 1 -file /tmp/rally_$1.sample > /dev/null 2>&1; kill -9 $p; break; }; done; wait $p 2>/dev/null; echo "$1: exit $? after $((t/2)) s"; grep -v "leaked\|_free_rids\|^$\|Godot Engine\|^Metal" /tmp/rally_$1.log | cut -c1-200 | head -${4:-12}

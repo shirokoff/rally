@@ -1,0 +1,4 @@
+wait 1.5;shot g_menu;start;wait .4;count 99999;wait .3;shot g_hudcount;hud 0;go 0 0;cam 0;wait 2.2;shot g_c0_0;go 400 0;cam 0;wait 2.2;shot g_c0_400;go 1500 0;cam 0;wait 2.2;shot g_c0_1500;quit
+wait .3;start;count 99999;hud 0;go 1845 0;cam 0;wait 2.2;shot g_c0_1845;go 2800 0;cam 0;wait 2.2;shot g_c0_2800;go 4700 0;cam 0;wait 2.2;shot g_c0_4700;go 5300 0;cam 0;wait 2.2;shot g_c0_5300;quit
+wait .3;start;count 99999;hud 0;go 1500 0;cam 1;wait 2;shot g_c1_1500;cam 2;wait 2;shot g_c2_1500;cam 3;wait 2;shot g_c3_1500;go 2800 0;cam 2;wait 2;shot g_c2_2800;cam 0;wait 1.4;hit 7 200 30 50;wait .7;hit 6 100 90 60;wait 1;look 120 0 0;wait .4;shot g_dmg;look 160 0 0;wait .5;shot g_side;quit
+wait .3;start;count 99999;hud 0;view 1000 900 40 -10;wait 2;shot g_v1000;view 3300 2500 200 -14;wait 2;shot g_v3300;view 6300 300 100 -2;wait 2;shot g_v6300;quit
